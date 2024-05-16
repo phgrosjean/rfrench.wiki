@@ -23,11 +23,16 @@ Etats du source :
 - cluster: rien à faire
 - foreign : rien à faire
 - KernSmooth : rien à faire
-- lattice : R-fr.po 6 à traduire
+- lattice : 
+   * R-fr.po 6 à traduire
 - MASS : rien à faire
-- Matrix : fr.po 175 à traduire, R-fr.po 137 à traduire
+- Matrix : 
+   * fr.po 175 à traduire, 
+   * R-fr.po 137 à traduire
 - mgcv : rien à faire
-- nlme : fr.po rien à traduire, R-fr.po 25 à traduire
+- nlme : 
+   * fr.po rien à traduire, 
+   * R-fr.po 25 à traduire
 - nnet : rien à faire
 - rpart : rien à faire
 - spatial : rien à faire
@@ -35,15 +40,31 @@ Etats du source :
 ## Autres packages dans la branche 4.4.0 :
 - base : tout est OK
 - compiler : tout est fait
-- graphics : 2 chaines à traduire dans R-fr.po, rien dans fr.po
-- grDevices : fr.po 32 à traduire, R-fr.po 32 à traduire
-- grid : fr.po 5 à traduire, R-fr.po 23 à traduire
-- methods : fr.po rien à traduire, R-fr.po 2 à traduire
+- graphics : 
+   * 2 chaines à traduire dans R-fr.po, 
+   * rien dans fr.po
+- grDevices : 
+   * fr.po 32 à traduire, 
+   * R-fr.po 32 à traduire
+- grid : 
+   * fr.po 5 à traduire, 
+   * R-fr.po 23 à traduire
+- methods : 
+   * fr.po rien à traduire, 
+   * R-fr.po 2 à traduire
 - parallel : tout est fait
-- splines : fr.po rien à traduire, R-fr.po 4 à traduire
-- stats : fr.po rien à traduire, R-fr.po 4 à traduire
+- splines : 
+   * fr.po rien à traduire, 
+   * R-fr.po 4 à traduire
+- stats : 
+   * fr.po rien à traduire, 
+   * R-fr.po 4 à traduire
 - stats4 : rien à faire
 - tcltk : rien à faire
-- tools : fr.po rien à faire, R-fr.po 65 à traduire
-- utils : fr.po 3 à traduire, R-fr.po 21 à traduire
+- tools : 
+   * fr.po rien à faire, 
+   * R-fr.po 65 à traduire
+- utils : 
+   * fr.po 3 à traduire, 
+   * R-fr.po 21 à traduire
 
