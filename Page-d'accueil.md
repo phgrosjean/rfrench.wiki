@@ -10,11 +10,11 @@ Etats du source :
 # Fichiers et statut
 
 ## rfrench/data.table :
-### R-fr.po : traduction en cours
+### [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/data.table/R-fr.po) : traduction en cours
 * 2024-05-13 12:47+0200 / Christian : reste 90 messages a traduire
 * ...
 
-### fr.po   : a traduire
+### [fr.po](https://github.com/phgrosjean/rfrench/blob/main/data.table/fr.po)   : a traduire
 * .....
 
 ## package Recommended:
