@@ -3,7 +3,9 @@ Welcome to the rfrench wiki!
 # Mettre à jour les fichiers .po
 Le travail se fait actuellement dans Git:
 * ouvrir un compte
-* demander à Philippe Grosjean de faire partie de ses collaborateurs
+* demander à Philippe Grosjean de faire partie de ses collaborateur
+
+Les fichiers doivent tous être en UTF-8.
 
 ## Travailler sur la branche main
 Bien si on est mono utilisateur (une personne/un fichier). Pas de garantie contre les écrasements en cas multi-utilisateur.
@@ -36,8 +38,9 @@ Ce procédé est plus laborieux et plusieurs utilisateurs peuvent refaire les m�
 Téléchargez à partir du site propriétaire -> [https://poedit.net/download](https://poedit.net/download)
 ## Utilisation
 ### Configurer
-* traducteur + mail : mettez a jour votre nom et votre adresse mail. Il seront insérés dans les métadonnées du fichier lors de sa sauvegarde
-* version du fichier .po : recuperez dans le fichier .pot  la version pour laquelle vous proposez la traduction
+* traducteur + mail : mettez a jour votre nom et votre adresse mail. Il seront insérés dans les métadonnées du fichier lors de sa sauvegarde sous "Last-Translator"
+* encodage des caractères : UTF-8 apparaîtra sous "Content-Type/charset"
+* version du fichier .po : recuperez dans le fichier .pot  la version pour laquelle vous proposez la traduction. Apparaîtra dans les métadonnées sous "Project-Id-Version"
 ### Traduire
 * afficher dans le menu la barre d'état; elle indique la progression du travail et combien il reste de messages à corriger.
    * à 100 % tout est traduit, le fichier est éventuellement en relecture
@@ -49,9 +52,23 @@ Téléchargez à partir du site propriétaire -> [https://poedit.net/download](h
 * n'hésitez pas à utiliser les suggestions de traduction (ouvrir le volet latéral du menu). Elles sont très fidèles. Choisir de préférence les messages longs du fichier .po qui offrent plus d'intétêt, et cliquer dessus pour faire apparaître la suggestion dans le volet.
 * utiliser les tabs pour les formes plurielles; très pratique.
 ### Relire
+* ouvrir le fichier dans l'interface web et vérifier la cohérence des métadonnées en tête. Exemple: 
+<pre>
+"Project-Id-Version: data.table 1.14.99\n"
+"POT-Creation-Date: 2023-12-28 12:46+0000\n"
+"PO-Revision-Date: 2024-05-13 12:47+0200\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 2.4.2\n"
+</pre> 
 * passez en revue chaque message et corrigez s'il y a lieu
 * enlever la bascule pour révision et supprimer le fuzzy 
-
+* les messages en fin de fichier précédés de # (commentaire) ne sont pas à traduire
 
 ## Version gratuite / payante
 * La version gratuite est suffisante pour le travail de traduction.
