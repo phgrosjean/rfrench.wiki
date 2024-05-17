@@ -3,9 +3,9 @@ Welcome to the rfrench wiki!
 # Mettre à jour les fichiers .po
 Le travail se fait actuellement dans Git:
 * ouvrir un compte
-* demander à Philippe Grosjean de faire partie de ses collaborateur
+* demander à Philippe Grosjean de faire partie de ses collaborateurs
 
-Les fichiers doivent tous être en UTF-8.
+Les fichiers .po doivent tous être en UTF-8.
 
 ## Travailler sur la branche main
 Bien si on est mono utilisateur (une personne/un fichier). Pas de garantie contre les écrasements en cas multi-utilisateur.
