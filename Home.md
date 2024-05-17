@@ -53,11 +53,11 @@ Téléchargez à partir du site propriétaire -> [https://poedit.net/download](h
 * utiliser les tabs pour les formes plurielles; très pratique.
 ### Relire
 * ouvrir le fichier dans l'interface web et vérifier la cohérence des métadonnées en tête. Exemple: 
-<pre>
+<pre><nowiki>
 "Project-Id-Version: data.table 1.14.99\n"
 "POT-Creation-Date: 2023-12-28 12:46+0000\n"
 "PO-Revision-Date: 2024-05-13 12:47+0200\n"
-"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
+"Last-Translator: Christian Wiat &lt;mymail@mysite.com&gt;\n"
 "Language-Team: \n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -65,7 +65,7 @@ Téléchargez à partir du site propriétaire -> [https://poedit.net/download](h
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Poedit 2.4.2\n"
-</pre> 
+</nowiki></pre> 
 * passez en revue chaque message et corrigez s'il y a lieu
 * enlever la bascule pour révision et supprimer le fuzzy 
 * les messages en fin de fichier précédés de # (commentaire) ne sont pas à traduire
