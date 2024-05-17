@@ -50,7 +50,7 @@ Téléchargez à partir du site propriétaire -> [https://poedit.net/download](h
 * utiliser les tabs pour les formes plurielles; très pratique.
 ### Relire
 * passez en revue chaque message et corrigez s'il y a lieu
-* eenlever la bascule piur révision pour supprimer le fuzzy 
+* enlever la bascule pour révision et supprimer le fuzzy 
 
 
 ## Version gratuite / payante
