@@ -46,7 +46,9 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/R-fr.po) 
 ### [nlme/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po) : 
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po/fr.po) rien a traduire
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po/R-fr.po) 25 à traduire
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po/R-fr.po)
+      * 25 à traduire
+      * 19 05 2024 Christian: interface web + Poedit ... ; traductions en cours.
       * ... 
 ### [nnet/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nnet/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nnet/po/R-fr.po) 
