@@ -36,10 +36,12 @@ Etats du source :
       * 19 05 2024 Christian: interface web + Poedit ... ; traductions terminées.
 ### [MASS/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po/R-fr.po) 
-### [Matrix/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po) : 
-   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/fr.po)) 175 à traduire
-      * ... 
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/R-fr.po) 137 à traduire
+### [Matrix/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po) : traduction en cours
+   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/fr.po)
+      * 175 à traduire
+      * 19 05 2024 Christian: interface web ; traductions en cours.
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/R-fr.po)
+      * 137 à traduire
       * ... 
 ### [mgcv/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po) : rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/fr.po) 
