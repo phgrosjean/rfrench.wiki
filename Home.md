@@ -21,9 +21,10 @@ Bien si on est mono utilisateur (une personne/un fichier). Pas de garantie contr
 * se positionner sur le fichier
 * cliquer sur l'icone du crayon pour ouvrir l'éditeur online
 * mettre à jour à main levée (pas de Poedit ici)
+* très rapide pour traduire les messages composés d'une seule ligne 
 * il faut connaître la syntaxe des fichiers .po; les messages en fin de fichiers commençant par un hash # ne sont pas à traduire
 * sauvegarder à l'aide du commit (bouton vert) + commentaire de mise à jour.
-* le main contient vos modifications et a avancé d'un commit 
+* la branche principale (main) contient vos modifications et a avancé d'un commit 
 
 ## Branche personnelle
 Ce procédé est plus laborieux et plusieurs utilisateurs peuvent refaire les mêmes traductions (...)
@@ -50,6 +51,7 @@ Téléchargez à partir du site propriétaire -> [https://poedit.net/download](h
    * le reste est composé de messages déjà traduits (volet supérieur gauche et droit)
    * et de messages à traduire (volet supérieur gauche seul, le droit est vide); c'est ce qui nous intéresse
 * n'hésitez pas à utiliser les suggestions de traduction (ouvrir le volet latéral du menu). Elles sont très fidèles. Choisir de préférence les messages longs du fichier .po qui offrent plus d'intétêt, et cliquer dessus pour faire apparaître la suggestion dans le volet.
+* utiliser l'option du menu permettant de recopier les longs messages EN dans le volet FR; facilite le suivi des termes à traduire et évite les erreurs de format %
 * utiliser les tabs pour les formes plurielles; très pratique.
 ### Relire
 * ouvrir le fichier dans l'interface web et vérifier la cohérence des métadonnées en tête. Exemple: 
@@ -57,7 +59,7 @@ Téléchargez à partir du site propriétaire -> [https://poedit.net/download](h
 "Project-Id-Version: data.table 1.14.99\n"
 "POT-Creation-Date: 2023-12-28 12:46+0000\n"
 "PO-Revision-Date: 2024-05-13 12:47+0200\n"
-"Last-Translator: Christian Wiat &lt;mymail@mysite.com&gt;\n"
+"Last-Translator: Paul Dupont &lt;mymail@mysite.com&gt;\n"
 "Language-Team: \n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
