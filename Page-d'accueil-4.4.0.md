@@ -42,18 +42,18 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/R-fr.po) 137 à traduire
       * ... 
 ### [mgcv/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po) : rien à faire
-   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/fr.po)) 
+   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/fr.po) 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/R-fr.po) 
-### [nlme/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po) : 
+### [nlme/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po) : **à relire**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po/fr.po) rien a traduire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po/R-fr.po)
       * 25 à traduire
       * 19 05 2024 Christian: interface web + Poedit ... ; traductions en cours.
-      * ... 
+      * 19 05 2024 Christian: traductions terminées + relu; terminé
 ### [nnet/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nnet/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nnet/po/R-fr.po) 
 ### [rpart/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po) : rien à faire
-   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/fr.po)) 
+   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/fr.po) 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/R-fr.po) 
 ### [spatial/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/spatial/po) : rien à faire 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/spatial/po/R-fr.po) 
