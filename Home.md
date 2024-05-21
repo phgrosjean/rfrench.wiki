@@ -37,6 +37,9 @@ Ce procédé est plus laborieux et plusieurs utilisateurs peuvent refaire les m�
 # Poedit
 ## Téléchargement
 Téléchargez à partir du site propriétaire -> [https://poedit.net/download](https://poedit.net/download)
+### Version gratuite / payante
+* La version gratuite est suffisante pour le travail de traduction.
+* La version payante (48 euros/an en 2024) débloque les limitations de la version gratuite en augmentant les possibilités.
 ## Utilisation
 ### Configurer
 * traducteur + mail : mettez a jour votre nom et votre adresse mail. Il seront insérés dans les métadonnées du fichier lors de sa sauvegarde sous "Last-Translator"
@@ -71,10 +74,6 @@ Téléchargez à partir du site propriétaire -> [https://poedit.net/download](h
 * passez en revue chaque message et corrigez s'il y a lieu
 * enlever la bascule pour révision et supprimer le fuzzy 
 * les messages en fin de fichier précédés de # (commentaire) ne sont pas à traduire
-
-## Version gratuite / payante
-* La version gratuite est suffisante pour le travail de traduction.
-* La version payante (48 euros/an en 2024) débloque les limitations de la version gratuite et augmente les possibilités.
 
 # Syntaxe Markdown
 ## Caractéristiques
