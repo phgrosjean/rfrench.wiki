@@ -40,9 +40,10 @@ Etats du source :
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/fr.po)
       * 175 à traduire
       * 19 05 2024 Christian: interface web ; traductions en cours.
-      * 20 05 2024 Christian: Poedit; 100% ; relecture en cours.
+      * 20 05 2024 Christian: Poedit; 100% ; relecture 1 en cours; terminée.
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/R-fr.po)
       * 137 à traduire
+      * 21 05 2024 Christian: interface web ; traductions en cours.
       * ... 
 ### [mgcv/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po) : rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/fr.po) 
