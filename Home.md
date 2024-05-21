@@ -11,13 +11,13 @@ Les fichiers .po doivent tous être en UTF-8.
 Bien si on est mono utilisateur (une personne/un fichier). Pas de garantie contre les écrasements en cas multi-utilisateur.
 ### Par téléchargement
 * se positionner sur le fichier
-* faire un download en local sur son Pc
-* mettre à jour le fichier manuellement ou par Poedit
+* faire un download du fichier .po en local sur son ordinateur
+* mettre à jour ce fichier manuellement ou par Poedit
 * sauvegarder
 * réimporter dans le répertoire par un upload file
 * mettre à jour le commentaire d'import
 * le main contient vos modifications et a avancé d'un commit
-### Sur l'interface web
+### Dans l'interface web
 * se positionner sur le fichier
 * cliquer sur l'icone du crayon pour ouvrir l'éditeur online
 * mettre à jour à main levée (pas de Poedit ici)
@@ -33,6 +33,8 @@ Ce procédé est plus laborieux et plusieurs utilisateurs peuvent refaire les m�
 * sauvegarder
 * resynchroniser avec le main pour être à niveau
 * faire une demande de pull request à Philippe qui sommera la traduction dans la branche Main
+## Utilisateurs avancés : client git
+Il est possible de cloner le dépôt Git en local sur votre ordinateur. Le client Git donne la possibilité à l'utilisateur de contrôler manuellement et de manière plus affinée, les opérations sur le dépôt Git (création de branche, gestion du stash, commit, merge...). C'est aussi valable si vous travaillez sur la branche Main ou sur votre branche personnelle. A vous de gérer les conflits et la synchronisation des produits. Réservé à un public averti.
 
 # Poedit
 ## Téléchargement
