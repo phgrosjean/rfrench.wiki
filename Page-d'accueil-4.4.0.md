@@ -22,6 +22,7 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/boot/po/R-fr.po) 
 ### [class/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/class/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/class/po/R-fr.po) 
+      * 23 05 2024 Christian relu, rien à signaler.
 ### [cluster/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/cluster/po): rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/cluster/po/fr.po) 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/cluster/po/R-fr.po) 
