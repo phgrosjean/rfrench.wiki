@@ -18,8 +18,9 @@ Etats du source :
 * .....
 
 ## package Recommended :
-### [boot/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/boot/po) : rien à faire
+### [boot/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/boot/po) : à relire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/boot/po/R-fr.po)
+      * rien à faire
       * 05 06 2024 Christian relu, correction orthographe. 
 ### [class/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/class/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/class/po/R-fr.po) 
