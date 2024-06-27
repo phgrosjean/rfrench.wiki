@@ -30,12 +30,12 @@ Etats du source :
       * 27 06 2024 Christian relu, rien à signaler. 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/cluster/po/R-fr.po) : à relire 
       * 27 06 2024 Christian relu, corrections.
-### [foreign/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po) : **relire fr.po**
+### [foreign/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po) : **relire fr.po + R-fr.po**
    * rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/fr.po): à relire
       * 27 06 2024 Christian relu, corrections.
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/R-fr.po)
-      *.... 
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/R-fr.po): à relire
+      * 27 06 2024 Christian relu, corrections 
 ### [KernSmooth/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/KernSmooth/po) : rien à faire 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/KernSmooth/po/R-fr.po) 
 ### [lattice/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/lattice/po) : **relire R-fr.po**
@@ -44,7 +44,7 @@ Etats du source :
       * 19 05 2024 Christian: interface web + Poedit ... ; traductions terminées.
 ### [MASS/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po/R-fr.po) 
-### [Matrix/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po) :  **à relire**
+### [Matrix/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po) :  **à relire fr.po + R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/fr.po)
       * 175 à traduire
       * 19 05 2024 Christian: interface web ; traductions en cours.
