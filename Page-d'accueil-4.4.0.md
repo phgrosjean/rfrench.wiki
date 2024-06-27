@@ -69,7 +69,8 @@ Etats du source :
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/fr.po) 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/R-fr.po) 
 ### [spatial/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/spatial/po) : rien à faire 
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/spatial/po/R-fr.po) 
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/spatial/po/R-fr.po)
+      * 27 06 2024 Christian relu, rien à signaler. 
 
 ## Autres packages dans la branche 4.4.0/src/library/) :
 ### [base/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po) : tout est OK
