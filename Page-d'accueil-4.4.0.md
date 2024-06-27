@@ -65,6 +65,7 @@ Etats du source :
       * 19 05 2024 Christian: traductions terminées + relu; terminé
 ### [nnet/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nnet/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nnet/po/R-fr.po) 
+      * 27 06 2024 Christian relu, rien à signaler. 
 ### [rpart/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po) : rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/fr.po) 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/R-fr.po) 
