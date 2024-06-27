@@ -36,8 +36,9 @@ Etats du source :
       * 27 06 2024 Christian relu, corrections.
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/R-fr.po): à relire
       * 27 06 2024 Christian relu, corrections 
-### [KernSmooth/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/KernSmooth/po) : rien à faire 
+### [KernSmooth/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/KernSmooth/po) : **relire R-fr.po** 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/KernSmooth/po/R-fr.po) 
+      * 27 06 2024 Christian relu, corrections 
 ### [lattice/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/lattice/po) : **relire R-fr.po**
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/lattice/po/R-fr.po) 
       * 6 à traduire : 
