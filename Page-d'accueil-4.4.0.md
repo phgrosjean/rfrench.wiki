@@ -58,7 +58,7 @@ Etats du source :
 ### [mgcv/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po) : rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/fr.po) 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/R-fr.po) 
-### [nlme/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po) : **relire fr.po + R-fr.po**
+### [nlme/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po) : **relire R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po/fr.po) 
       * rien a traduire
       * 27 06 2024 Christian relu, rien à signaler. 
