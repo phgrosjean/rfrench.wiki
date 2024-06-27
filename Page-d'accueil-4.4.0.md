@@ -70,6 +70,7 @@ Etats du source :
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/fr.po) 
       * 27 06 2024 Christian relu, rien à signaler.
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/rpart/po/R-fr.po) 
+      * 27 06 2024 Christian relu, rien à signaler.
 ### [spatial/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/spatial/po) : rien à faire 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/spatial/po/R-fr.po)
       * 27 06 2024 Christian relu, rien à signaler. 
