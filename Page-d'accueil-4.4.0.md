@@ -30,9 +30,12 @@ Etats du source :
       * 27 06 2024 Christian relu, rien à signaler. 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/cluster/po/R-fr.po) : à relire 
       * 27 06 2024 Christian relu, corrections.
-### [foreign/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po) : rien à faire
-   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/fr.po) 
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/R-fr.po) 
+### [foreign/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po) : **relire fr.po**
+   * rien à faire
+   * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/fr.po): à relire
+      * 27 06 2024 Christian relu, corrections.
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/R-fr.po)
+      *.... 
 ### [KernSmooth/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/KernSmooth/po) : rien à faire 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/KernSmooth/po/R-fr.po) 
 ### [lattice/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/lattice/po) : **relire R-fr.po**
