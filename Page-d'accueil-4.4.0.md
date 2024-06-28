@@ -43,18 +43,22 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/lattice/po/R-fr.po) 
       * 6 à traduire : 
       * 19 05 2024 Christian: interface web + Poedit ... ; traductions terminées.
-### [MASS/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po) : rien à faire
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po/R-fr.po) 
+### [MASS/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po) : 
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po/R-fr.po)
+      * rien à faire
+      * 28 06 2024 Christian  
 ### [Matrix/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po) :  **relire fr.po + R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/fr.po)
       * 175 à traduire
       * 19 05 2024 Christian: interface web ; traductions en cours.
       * 20 05 2024 Christian: Poedit; 100% ; relecture 1 en cours; terminée.
+      * 28 06 2024 Christian: check quotes
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/R-fr.po)
       * 137 à traduire
       * 21 05 2024 Christian: interface web ; traductions en cours.
       * 23 05 2024 Christian: Poedit traduits 265 (100%); relecture1 en cours.
       * 23 05 2024 Christian: web interface; relecture1 terminée 
+      * 28 06 2024 Christian: check quotes
 ### [mgcv/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po) : **relire fr.po + R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/fr.po) 
       * 28 06 2024 Christian relu, corrections
