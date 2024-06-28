@@ -55,9 +55,11 @@ Etats du source :
       * 21 05 2024 Christian: interface web ; traductions en cours.
       * 23 05 2024 Christian: Poedit traduits 265 (100%); relecture1 en cours.
       * 23 05 2024 Christian: web interface; relecture1 terminée 
-### [mgcv/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po) : rien à faire
+### [mgcv/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po) : **relire R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/fr.po) 
+      * 27 06 2024 Christian 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/mgcv/po/R-fr.po) 
+      * 28 06 2024 Christian relu, corrections
 ### [nlme/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po) : **relire R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/nlme/po/fr.po) 
       * rien a traduire
