@@ -43,10 +43,10 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/lattice/po/R-fr.po) 
       * 6 à traduire : 
       * 19 05 2024 Christian: interface web + Poedit ... ; traductions terminées.
-### [MASS/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po) : 
+### [MASS/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po) : **relire R-fr.po**
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po/R-fr.po)
-      * rien à faire
-      * 28 06 2024 Christian  
+      * rien à traduire
+      * 28 06 2024 Christian  relu, corrections 
 ### [Matrix/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po) :  **relire fr.po + R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/Matrix/po/fr.po)
       * 175 à traduire
