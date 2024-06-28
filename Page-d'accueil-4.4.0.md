@@ -20,7 +20,6 @@ Etats du source :
 ## package Recommended :
 ### [boot/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/boot/po) : **relire R-fr.po**
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/boot/po/R-fr.po)
-      * rien à faire
       * 05 06 2024 Christian relu, correction orthographe. 
 ### [class/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/class/po) : rien à faire
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/class/po/R-fr.po) 
@@ -31,7 +30,6 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/cluster/po/R-fr.po) : à relire 
       * 27 06 2024 Christian relu, corrections.
 ### [foreign/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po) : **relire fr.po + R-fr.po**
-   * rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/fr.po): à relire
       * 27 06 2024 Christian relu, corrections.
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/foreign/po/R-fr.po): à relire
@@ -43,6 +41,7 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/lattice/po/R-fr.po) 
       * 6 à traduire : 
       * 19 05 2024 Christian: interface web + Poedit ... ; traductions terminées.
+      * 28 06 2024 Christian  relu, corrections 
 ### [MASS/po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po) : **relire R-fr.po**
    * [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/Recommended/MASS/po/R-fr.po)
       * rien à traduire
