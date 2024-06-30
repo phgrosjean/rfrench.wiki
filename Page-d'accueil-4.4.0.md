@@ -139,8 +139,8 @@ Etats du source :
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/utils/po/fr.po) 
       * 3 à traduire, 
       * 30 06 2024 Christian translation via Poedit
-      * ...
+      * 30 06 2024 Christian relu, corrigé
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/utils/po/R-fr.po) 
       * 21 à traduire
-      * ...
+      * 30 06 2024 Christian translation via Poedit en cours
 
