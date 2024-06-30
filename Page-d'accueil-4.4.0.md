@@ -135,12 +135,13 @@ Etats du source :
       * 28 06 2024 Christian translation via Poedit
       * 29 06 2024 Christian relecture en cours 
       * 30 06 2024 Christian completed 
-### [utils/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/utils/po): 
+### [utils/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/utils/po): **relire fr.po + R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/utils/po/fr.po) 
       * 3 à traduire, 
       * 30 06 2024 Christian translation via Poedit
       * 30 06 2024 Christian relu, corrigé
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/utils/po/R-fr.po) 
       * 21 à traduire
-      * 30 06 2024 Christian translation via Poedit en cours
+      * 30 06 2024 Christian translation via Poedit
+      * 01 07 2024 Christian relecture en cours
 
