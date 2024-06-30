@@ -1,7 +1,7 @@
 Welcome to the rfrench wiki!
 
 # Mettre à jour les fichiers .po
-Le travail se fait actuellement dans Git:
+Le travail se fait actuellement dans Github:
 * ouvrir un compte
 * demander à Philippe Grosjean de faire partie de ses collaborateurs
 
