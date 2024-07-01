@@ -117,11 +117,13 @@ Etats du source :
       * ...
 ### [stats/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po) : 
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po/fr.po) rien à traduire, 
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po/R-fr.po) 4 à traduire
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po/R-fr.po)
+      * 4 à traduire
+      * 01 07 2024 Christian traduction Poedit en cours
       * ...
-### [stats4/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats4/po) : rien à faire
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats4/po/fr.po)  
+### [stats4/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats4/po) : rien à faire 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats4/po/R-fr.po)
+      * 01 07 2024 Christian relu, rien à signaler.
 ### [tcltk/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/tcltk/po) : rien à faire
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/tcltk/po/fr.po) 
       * 28 06 2024 Christian relu, rien à signaler. 
@@ -143,5 +145,5 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/utils/po/R-fr.po) 
       * 21 à traduire
       * 30 06 2024 Christian translation via Poedit
-      * 01 07 2024 Christian relecture en cours
+      * 01 07 2024 Christian relu, corrigé
 
