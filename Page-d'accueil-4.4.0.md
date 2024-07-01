@@ -85,11 +85,15 @@ Etats du source :
 
 ## Autres packages dans la branche 4.4.0/src/library/ :
 ### [base/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po) : tout est OK
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/R-fr.po) 
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/R-fr.po)
+      * ... 
    * [Gui-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/Gui-fr.po)
+      * ...
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/fr.po)
+      * ...
 ### [compiler/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po) : tout est fait
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po/R-fr.po)
+      * ...
 ### [graphics/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/graphics/po) : 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/graphics/po/R-fr.po) 2 chaines à traduire dans 
       * ... 
@@ -105,19 +109,23 @@ Etats du source :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po/R-fr.po) 23 à traduire
       * ...
 ### [methods/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po) : 
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/fr.po) rien à traduire, 
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/fr.po) rien à traduire,
+      * ... 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/R-fr.po) 2 à traduire
       * ...
 ### [parallel/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po): tout est fait
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po/fr.po) rien à traduire, 
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po/fr.po) rien à traduire,
+      * ... 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po/R-fr.po)
+      * ...
 ### [splines/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po): 
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po/fr.po) rien à traduire, 
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po/fr.po) rien à traduire,
+      * ... 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po/R-fr.po) 4 à traduire
       * ...
 ### [stats/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po) : **relire fr.po + R-fr.po**  
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po/fr.po) 
-      * rien à traduire 
+      * 01 07 2024 Christian traductions Poedit 
       * 02 07 2024 Christian relecture en cours
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po/R-fr.po)
       * 4 à traduire
