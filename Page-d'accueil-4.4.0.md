@@ -103,10 +103,14 @@ Etats du source :
       * ... 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grDevices/po/R-fr.po) 32 à traduire
       * ...
-### [grid/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po) : 
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po/fr.po) 5 à traduire, 
+### [grid/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po): **relire fr.po + R-fr.po**  
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po/fr.po)
+      * 5 à traduire, 
+      * 03 07 2024 Christian traductions Poedit - en cours
       * ...
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po/R-fr.po) 23 à traduire
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po/R-fr.po)
+      * 23 à traduire
+      * 03 07 2024 Christian traductions Poedit - en cours
       * ...
 ### [methods/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po) : **relire fr.po + R-fr.po** 
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/fr.po) 
