@@ -118,13 +118,14 @@ Etats du source :
       * ... 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po/R-fr.po)
       * ...
-### [splines/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po): 
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po/fr.po) rien à traduire,
-      * ... 
+### [splines/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po): **relire R-fr.po**
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po/fr.po)
+      * rien à traduire,
+      * 02 07 2024 Christian relu. Rien a signaler.
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po/R-fr.po)
       * 4 à traduire
       * 02 07 2024 Christian traductions Poedit
-      * ...
+      * 02 07 2024 Christian relu.
 ### [stats/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po) : **relire fr.po + R-fr.po**  
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/stats/po/fr.po) 
       * 01 07 2024 Christian traductions Poedit 
