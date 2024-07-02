@@ -108,16 +108,17 @@ Etats du source :
       * ...
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po/R-fr.po) 23 à traduire
       * ...
-### [methods/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po) : 
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/fr.po) rien à traduire,
-      * ... 
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/R-fr.po) 2 à traduire
-      * ...
-### [parallel/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po): tout est fait
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po/fr.po) rien à traduire,
-      * ... 
+### [methods/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po) : **relire fr.po + R-fr.po** 
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/fr.po) 
+      * 02 07 2024 Christian relu. Corrections.
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/methods/po/R-fr.po) 
+      * 2 à traduire
+      * 02 07 2024 Christian relu. Corrections.
+### [parallel/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po): **relire fr.po + R-fr.po**
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po/fr.po)
+      * 02 07 2024 Christian relu. Corrections. 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/parallel/po/R-fr.po)
-      * ...
+      * 02 07 2024 Christian relu. Corrections.
 ### [splines/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po): **relire R-fr.po**
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/splines/po/fr.po)
       * rien à traduire,
