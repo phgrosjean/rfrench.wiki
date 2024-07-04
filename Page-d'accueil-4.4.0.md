@@ -84,18 +84,20 @@ Etats du source :
       * 27 06 2024 Christian relu, rien à signaler. 
 
 ## Autres packages dans la branche 4.4.0/src/library/ :
-### [base/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po) : tout est OK
+### [base/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po) : 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/R-fr.po)
+      * 04 07 2024 Christian traductions Poedit - en cours
       * ... 
    * [Gui-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/Gui-fr.po)
-      * ...
-   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/fr.po)
-      * ...
-### [compiler/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po) :
-   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po/R-fr.po)
-      * tout est fait
       * 04 07 2024 Christian traductions Poedit - en cours
       * ...
+   * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/fr.po)
+      * 04 07 2024 Christian traductions Poedit - en cours
+      * ...
+### [compiler/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po): **relire R-fr.po**
+   * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po/R-fr.po)
+      * 04 07 2024 Christian traductions Poedit
+      * 04 07 2024 Christian relu. Corrections.
 ### [graphics/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/graphics/po): **relire fr.po + R-fr.po** 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/graphics/po/R-fr.po) 
       * 2 chaines à traduire
