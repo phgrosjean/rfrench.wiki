@@ -91,8 +91,10 @@ Etats du source :
       * ...
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/fr.po)
       * ...
-### [compiler/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po) : tout est fait
+### [compiler/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po) :
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po/R-fr.po)
+      * tout est fait
+      * 04 07 2024 Christian traductions Poedit - en cours
       * ...
 ### [graphics/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/graphics/po): **relire fr.po + R-fr.po** 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/graphics/po/R-fr.po) 
@@ -102,15 +104,15 @@ Etats du source :
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/graphics/po/fr.po) 
       * rien
       * 03 07 2024 Christian relu. Corrections.
-### [grDevices/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grDevices/po): 
+### [grDevices/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grDevices/po): **relire fr.po + R-fr.po** 
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grDevices/po/fr.po) 
       * 32 à traduire,
-      * 03 07 2024 Christian traductions Poedit - en cours
-      * ... 
+      * 03 07 2024 Christian traductions Poedit 
+      * 04 07 2024 Christian relu, corrigé
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grDevices/po/R-fr.po) 
       * 32 à traduire
-      * 03 07 2024 Christian traductions Poedit - en cours
-      * ...
+      * 03 07 2024 Christian traductions Poedit
+      * 04 07 2024 Christian relu, corrigé
 ### [grid/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po): **relire fr.po + R-fr.po**  
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/grid/po/fr.po)
       * 5 à traduire, 
