@@ -87,8 +87,7 @@ Etats du source :
 ### [base/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po) : 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/R-fr.po)
       * 04 07 2024 Christian traductions Poedit - rien
-      * 04 07 2024 Christian relecture - en cours
-      * ... 
+      * 04 07 2024 Christian relecture - corrigé.
    * [Gui-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/Gui-fr.po)
       * 04 07 2024 Christian traductions Poedit - rien
       * 04 07 2024 Christian relecture - en cours
