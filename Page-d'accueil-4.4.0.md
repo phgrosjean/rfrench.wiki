@@ -84,18 +84,16 @@ Etats du source :
       * 27 06 2024 Christian relu, rien à signaler. 
 
 ## Autres packages dans la branche 4.4.0/src/library/ :
-### [base/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po) : 
+### [base/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po) :**relire R-fr.po + Gui-fr.po + fr.po** 
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/R-fr.po)
       * 04 07 2024 Christian traductions Poedit - rien
       * 04 07 2024 Christian relecture - corrigé.
    * [Gui-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/Gui-fr.po)
       * 04 07 2024 Christian traductions Poedit - rien
-      * 04 07 2024 Christian relecture - en cours
-      * ...
+      * 05 07 2024 Christian relecture - corrigé.
    * [fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/base/po/fr.po)
       * 04 07 2024 Christian traductions Poedit - rien
-      * 04 07 2024 Christian relecture - en cours
-      * ...
+      * 05 07 2024 Christian relecture - corrigé.
 ### [compiler/po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po): **relire R-fr.po**
    * [R-fr.po](https://github.com/phgrosjean/rfrench/tree/main/4.4.0/src/library/compiler/po/R-fr.po)
       * 04 07 2024 Christian traductions Poedit
