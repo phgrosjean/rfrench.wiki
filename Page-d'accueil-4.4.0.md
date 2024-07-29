@@ -10,9 +10,10 @@ Etats du source :
 # Fichiers et statut
 
 ## rfrench/data.table :
-### [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/data.table/R-fr.po) : traduction en cours
+### [R-fr.po](https://github.com/phgrosjean/rfrench/blob/main/data.table/R-fr.po) : terminé 1 relecture
 * 2024-05-13 12:47+0200 / Christian : reste 90 messages a traduire
-* ...
+* 2024 juillet  Philippe traduction terminées; delta is set to Fuzzy
+* 2024-07-29 10:17 / Christian : relecture des Fuzzy, terminé; corrections.
 
 ### [fr.po](https://github.com/phgrosjean/rfrench/blob/main/data.table/fr.po)   : a traduire
 * .....
